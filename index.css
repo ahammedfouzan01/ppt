@@ -1,0 +1,240 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #020F0B;
+  --color-forest-900: #041913;
+  --color-forest-850: #062119;
+  --color-emerald-900: #082E23;
+  --color-emerald-800: #0B3D2E;
+  --color-emerald-700: #10523E;
+  --color-emerald-600: #176A51;
+
+  --color-gold-100: #F7ECCE;
+  --color-gold-200: #EBD69C;
+  --color-gold-300: #DEC072;
+  --color-gold-400: #C8A24A;
+  --color-gold-450: #A9832F;
+  --color-gold-500: #9A7428;
+  --color-gold-600: #876319;
+  --color-gold-700: #66490F;
+
+  --color-ivory-50: #FCF9F3;
+  --color-ivory-100: #F6F1E6;
+  --color-ivory-200: #ECE3CF;
+  --color-ivory-300: #DDD0B4;
+
+  --color-obsidian-950: #0E0807;
+  --color-obsidian-900: #180E0C;
+  --color-obsidian-800: #271612;
+  --color-ember-400: #C68B49;
+  --color-ember-300: #DEB078;
+
+  --font-classical: "Amiri", "Noto Naskh Arabic", Georgia, serif;
+  --font-naskh: "Noto Naskh Arabic", "Amiri", serif;
+  --font-sans-ar: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-serif-en: "Cormorant Garamond", Georgia, serif;
+  --font-sans-en: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-ml-serif: "Noto Serif Malayalam", "Noto Sans Malayalam", serif;
+  --font-ml-sans: "Noto Sans Malayalam", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans-ar), var(--font-ml-sans);
+  }
+}
+
+.font-classical {
+  font-family: var(--font-classical);
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
+}
+
+.font-naskh {
+  font-family: var(--font-naskh);
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
+}
+
+.font-sans-ar {
+  font-family: var(--font-sans-ar), var(--font-ml-sans);
+}
+
+.font-serif-en {
+  font-family: var(--font-serif-en);
+}
+
+.font-sans-en {
+  font-family: var(--font-sans-en);
+}
+
+.font-ml-serif {
+  font-family: var(--font-ml-serif);
+  text-rendering: optimizeLegibility;
+}
+
+.font-ml-sans {
+  font-family: var(--font-ml-sans);
+  text-rendering: optimizeLegibility;
+}
+
+/* Specular metallic gold display title effect for dark emerald slides */
+.text-gold-metallic {
+  background: linear-gradient(
+    135deg,
+    #f5e7be 0%,
+    #d6b25e 38%,
+    #f1dfaa 64%,
+    #a9832f 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* High-contrast antique gold headline gradient for warm ivory slides */
+.text-gold-etched {
+  background: linear-gradient(135deg, #6e4f11 0%, #a9832f 48%, #65470d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Islamic 8-fold interlocking star geometric background — crisp vector pattern */
+.pattern-islamic-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C8A24A' stroke-width='0.6' stroke-opacity='0.10'%3E%3Cpath d='M48 0L60 36L96 48L60 60L48 96L36 60L0 48L36 36Z'/%3E%3Cpath d='M14.06 14.06L48 26L81.94 14.06L70 48L81.94 81.94L48 70L14.06 81.94L26 48Z'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3Ccircle cx='0' cy='0' r='12'/%3E%3Ccircle cx='96' cy='0' r='12'/%3E%3Ccircle cx='0' cy='96' r='12'/%3E%3Ccircle cx='96' cy='96' r='12'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+.pattern-islamic-ivory {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23A9832F' stroke-width='0.55' stroke-opacity='0.068'%3E%3Cpath d='M48 0L60 36L96 48L60 60L48 96L36 60L0 48L36 36Z'/%3E%3Cpath d='M14.06 14.06L48 26L81.94 14.06L70 48L81.94 81.94L48 70L14.06 81.94L26 48Z'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3Ccircle cx='0' cy='0' r='12'/%3E%3Ccircle cx='96' cy='0' r='12'/%3E%3Ccircle cx='0' cy='96' r='12'/%3E%3Ccircle cx='96' cy='96' r='12'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+.pattern-islamic-ember {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B49' stroke-width='0.55' stroke-opacity='0.085'%3E%3Cpath d='M48 0L60 36L96 48L60 60L48 96L36 60L0 48L36 36Z'/%3E%3Cpath d='M14.06 14.06L48 26L81.94 14.06L70 48L81.94 81.94L48 70L14.06 81.94L26 48Z'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+/* Subtle fine linen paper texture for editorial ivory Synclo cards */
+.synclo-paper-grain {
+  background-image:
+    radial-gradient(rgba(169, 131, 47, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(8, 46, 35, 0.03) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.ivory-card {
+  background: linear-gradient(180deg, rgba(252, 250, 245, 0.96) 0%, rgba(245, 239, 226, 0.94) 100%);
+  border: 1px solid rgba(169, 131, 47, 0.28);
+  box-shadow: 0 10px 28px rgba(8, 46, 35, 0.065), inset 0 1px 0 rgba(255, 255, 255, 0.88);
+}
+
+.synclo-framed-col {
+  background: rgba(255, 253, 248, 0.84);
+  border: 1px solid rgba(169, 131, 47, 0.34);
+  box-shadow: 0 6px 20px rgba(8, 46, 35, 0.05);
+}
+
+.emerald-glass-card {
+  background: linear-gradient(180deg, rgba(8, 46, 35, 0.84) 0%, rgba(4, 25, 19, 0.92) 100%);
+  border: 1px solid rgba(200, 162, 74, 0.38);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(235, 214, 156, 0.14);
+}
+
+.ember-glass-card {
+  background: linear-gradient(180deg, rgba(35, 19, 15, 0.86) 0%, rgba(19, 10, 8, 0.93) 100%);
+  border: 1px solid rgba(198, 139, 73, 0.36);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(222, 176, 120, 0.14);
+}
+
+/* Custom sleek thin scrollbar */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: rgba(4, 25, 19, 0.45);
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(200, 162, 74, 0.42);
+  border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 162, 74, 0.68);
+}
+
+/* Hide scrollbar neatly on horizontal mobile pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes slow-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-orbit {
+  animation: slow-orbit 140s linear infinite;
+}
+
+.animate-slow-orbit-reverse {
+  animation: slow-orbit 180s linear infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-slow-orbit,
+  .animate-slow-orbit-reverse {
+    animation: none;
+  }
+}
+
+/* Clean print deck styling (one 16:9 slide per landscape page) */
+@media print {
+  @page {
+    size: 1280px 720px landscape;
+    margin: 0;
+  }
+
+  html,
+  body,
+  #root {
+    height: auto !important;
+    overflow: visible !important;
+    background: #041913 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-deck {
+    display: block !important;
+  }
+
+  .print-slide-page {
+    width: 1280px;
+    height: 720px;
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
+    position: relative;
+  }
+}
